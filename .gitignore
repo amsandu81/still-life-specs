@@ -1,0 +1,47 @@
+# BEGIN Lens Studio managed Agents-Docs block
+.mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+.codex/config.toml
+.claude/settings.local.json
+ls-live-instance.json
+ls-live-instance.json.tmp
+# END Lens Studio managed Agents-Docs block
+
+# Lens Studio generated / local workspace state
+Cache/
+Support/
+PluginsUserPreferences/
+Workspaces/
+.virtual-scene*.json
+leaf_plugin_settings.json
+*.esproj.*.lock
+*.lock
+
+# Local multi-agent orchestration & IDE configs (keep out of public Devpost repo)
+.agents/
+.agent/
+_agents/
+_agent/
+agent/
+.clad/
+.claude/
+.codex/
+.cursor/
+.vscode/
+.run/
+CLAUDE.md
+skills-lock.json
+
+# OS & secrets
+.DS_Store
+._*
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+
+# Added by Lens Studio (LEAF plugin)
+leaf_plugin_settings.json

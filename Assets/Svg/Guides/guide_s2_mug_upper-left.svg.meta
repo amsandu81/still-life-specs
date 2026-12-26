@@ -1,0 +1,18 @@
+- !<AssetImportMetadata/d656d708-7cbe-4f17-b6c4-6b439c1d2419>
+  ImportedAssetIds:
+    VectorComposite: !<reference> e63c9c4c-82f0-478a-9b3a-cdca3722ef3e
+  ImporterName: VectorCompositeImporter
+  PrimaryAsset: !<reference> e63c9c4c-82f0-478a-9b3a-cdca3722ef3e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    VectorComposite: !<own> 65b83542-40d1-4907-859b-11ee85abf00d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<VectorCompositeAssetData/65b83542-40d1-4907-859b-11ee85abf00d>
+  FontSource: !<reference> 00000000-0000-0000-0000-000000000000

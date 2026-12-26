@@ -1,0 +1,98 @@
+- !<AssetImportMetadata/57101806-71fa-41b8-9314-10eb05c93f44>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 467d99c5-6040-4da3-99df-87116dc755dc
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 467d99c5-6040-4da3-99df-87116dc755dc
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> de322084-3efb-443d-af12-7da7da6f25a4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/de322084-3efb-443d-af12-7da7da6f25a4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 7080e57a-fb21-4065-ac1f-3bbd26727b76
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    canvasArGuideOverlay: false
+    canvasCornerTicks: false
+    canvasStandIn: false
+    canvasStandInCrossfade: false
+    easelWoodFrame: false
+    lightBuddyHost: false
+    paintbrushPropHost: false
+    palettePropHost: false
+    sculptureMeshHost: false
+    sunArcTrackHost: false
+    sunMarkerFarLeftHost: false
+    sunMarkerFarRightHost: false
+    sunMarkerUpperLeftHost: false
+    sunMarkerUpperRightHost: false
+    sunOrbCoreHost: false
+    sunOrbHaloHost: false
+    tabletopBoardHost: false
+    vertexColorMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - vertexColorMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      easelWoodFrame: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      tabletopBoardHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      palettePropHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      paintbrushPropHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasStandIn: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasStandInCrossfade: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasCornerTicks: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasArGuideOverlay: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sculptureMeshHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lightBuddyHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunArcTrackHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunOrbCoreHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunOrbHaloHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerFarLeftHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerUpperLeftHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerUpperRightHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerFarRightHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material vertexColorMaterial
+    - // @input SceneObject easelWoodFrame
+    - // @input SceneObject tabletopBoardHost
+    - // @input SceneObject palettePropHost
+    - // @input SceneObject paintbrushPropHost
+    - // @input SceneObject canvasStandIn
+    - // @input SceneObject canvasStandInCrossfade
+    - // @input SceneObject canvasCornerTicks
+    - // @input SceneObject canvasArGuideOverlay
+    - // @input SceneObject sculptureMeshHost
+    - // @input SceneObject lightBuddyHost
+    - // @input SceneObject sunArcTrackHost
+    - // @input SceneObject sunOrbCoreHost
+    - // @input SceneObject sunOrbHaloHost
+    - // @input SceneObject sunMarkerFarLeftHost
+    - // @input SceneObject sunMarkerUpperLeftHost
+    - // @input SceneObject sunMarkerUpperRightHost
+    - // @input SceneObject sunMarkerFarRightHost

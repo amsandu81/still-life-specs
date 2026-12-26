@@ -1,0 +1,104 @@
+- !<AssetImportMetadata/772f7974-0816-4a4d-a587-e2e23717171f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 70f70449-24ed-4ad7-9652-814d84a3d7b6
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 70f70449-24ed-4ad7-9652-814d84a3d7b6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b429a97d-cdb5-4fba-bd84-8067aa56c47f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b429a97d-cdb5-4fba-bd84-8067aa56c47f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: cd36ec99-08c9-4428-885f-5f6f4c53f3aa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    canvasArGuideOverlayObj: false
+    canvasCornerTicksObj: false
+    canvasStandInCrossfadeObj: false
+    canvasStandInObj: false
+    formsBuilder: false
+    lightBuddy3D: false
+    linenSettleAudio: false
+    paintbrushPropObj: false
+    palettePropObj: false
+    proximityController: false
+    sculpture3DRoot: false
+    sunArcRoot: false
+    sunMarkerFarLeftTarget: false
+    sunMarkerFarRightTarget: false
+    sunMarkerUpperLeftTarget: false
+    sunMarkerUpperRightTarget: false
+    sunOrbTarget: false
+    textureCatalog: false
+    uiManager: false
+    woodTickAudio: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - formsBuilder: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      proximityController: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      uiManager: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      textureCatalog: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      sculpture3DRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunArcRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunOrbTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerFarLeftTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerUpperLeftTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerUpperRightTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sunMarkerFarRightTarget: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      palettePropObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      paintbrushPropObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lightBuddy3D: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasStandInObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasStandInCrossfadeObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasCornerTicksObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      canvasArGuideOverlayObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      woodTickAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      linenSettleAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 formsBuilder
+    - // @input AssignableType_2 proximityController
+    - // @input AssignableType_3 uiManager
+    - // @input AssignableType_4 textureCatalog
+    - // @input SceneObject sculpture3DRoot
+    - // @input SceneObject sunArcRoot
+    - // @input SceneObject sunOrbTarget
+    - // @input SceneObject sunMarkerFarLeftTarget
+    - // @input SceneObject sunMarkerUpperLeftTarget
+    - // @input SceneObject sunMarkerUpperRightTarget
+    - // @input SceneObject sunMarkerFarRightTarget
+    - // @input SceneObject palettePropObj
+    - // @input SceneObject paintbrushPropObj
+    - // @input SceneObject lightBuddy3D
+    - // @input SceneObject canvasStandInObj
+    - // @input SceneObject canvasStandInCrossfadeObj
+    - // @input SceneObject canvasCornerTicksObj
+    - // @input SceneObject canvasArGuideOverlayObj
+    - // @input Component.AudioComponent woodTickAudio
+    - // @input Component.AudioComponent linenSettleAudio

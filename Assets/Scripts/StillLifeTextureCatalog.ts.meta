@@ -1,0 +1,212 @@
+- !<AssetImportMetadata/da9b17c9-75bc-49e5-ae06-a385523391f7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d951efd9-38f7-4e5a-b9a6-82d91d77af0d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d951efd9-38f7-4e5a-b9a6-82d91d77af0d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e26ffd6c-88a7-4190-9c9a-d7b4d7fdc69a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e26ffd6c-88a7-4190-9c9a-d7b4d7fdc69a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 5f6c6260-a8f4-4e55-ada9-fd734fe66266
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    guideCornerTicks: false
+    guideS1Apple: false
+    guideS1Mug: false
+    guideS1Vase: false
+    guideS2AppleFarLeft: false
+    guideS2AppleFarRight: false
+    guideS2AppleUpperLeft: false
+    guideS2AppleUpperRight: false
+    guideS2MugFarLeft: false
+    guideS2MugFarRight: false
+    guideS2MugUpperLeft: false
+    guideS2MugUpperRight: false
+    guideS2VaseFarLeft: false
+    guideS2VaseFarRight: false
+    guideS2VaseUpperLeft: false
+    guideS2VaseUpperRight: false
+    guideS3AppleFarLeft: false
+    guideS3AppleFarRight: false
+    guideS3AppleUpperLeft: false
+    guideS3AppleUpperRight: false
+    guideS3MugFarLeft: false
+    guideS3MugFarRight: false
+    guideS3MugUpperLeft: false
+    guideS3MugUpperRight: false
+    guideS3VaseFarLeft: false
+    guideS3VaseFarRight: false
+    guideS3VaseUpperLeft: false
+    guideS3VaseUpperRight: false
+    standinS0Linen: false
+    standinS1Apple: false
+    standinS1Mug: false
+    standinS1Vase: false
+    standinS2AppleFarLeft: false
+    standinS2AppleFarRight: false
+    standinS2AppleUpperLeft: false
+    standinS2AppleUpperRight: false
+    standinS2MugFarLeft: false
+    standinS2MugFarRight: false
+    standinS2MugUpperLeft: false
+    standinS2MugUpperRight: false
+    standinS2VaseFarLeft: false
+    standinS2VaseFarRight: false
+    standinS2VaseUpperLeft: false
+    standinS2VaseUpperRight: false
+    standinS3AppleFarLeft: false
+    standinS3AppleFarRight: false
+    standinS3AppleUpperLeft: false
+    standinS3AppleUpperRight: false
+    standinS3MugFarLeft: false
+    standinS3MugFarRight: false
+    standinS3MugUpperLeft: false
+    standinS3MugUpperRight: false
+    standinS3VaseFarLeft: false
+    standinS3VaseFarRight: false
+    standinS3VaseUpperLeft: false
+    standinS3VaseUpperRight: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - guideCornerTicks: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS1Mug: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS1Apple: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS1Vase: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2MugFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2MugUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2MugUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2MugFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2AppleFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2AppleUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2AppleUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2AppleFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2VaseFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2VaseUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2VaseUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS2VaseFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3MugFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3MugUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3MugUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3MugFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3AppleFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3AppleUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3AppleUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3AppleFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3VaseFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3VaseUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3VaseUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      guideS3VaseFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS0Linen: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS1Mug: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS1Apple: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS1Vase: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2MugFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2MugUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2MugUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2MugFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2AppleFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2AppleUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2AppleUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2AppleFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2VaseFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2VaseUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2VaseUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS2VaseFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3MugFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3MugUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3MugUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3MugFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3AppleFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3AppleUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3AppleUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3AppleFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3VaseFarLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3VaseUpperLeft: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3VaseUpperRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      standinS3VaseFarRight: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Texture guideCornerTicks
+    - // @input Asset.Texture guideS1Mug
+    - // @input Asset.Texture guideS1Apple
+    - // @input Asset.Texture guideS1Vase
+    - // @input Asset.Texture guideS2MugFarLeft
+    - // @input Asset.Texture guideS2MugUpperLeft
+    - // @input Asset.Texture guideS2MugUpperRight
+    - // @input Asset.Texture guideS2MugFarRight
+    - // @input Asset.Texture guideS2AppleFarLeft
+    - // @input Asset.Texture guideS2AppleUpperLeft
+    - // @input Asset.Texture guideS2AppleUpperRight
+    - // @input Asset.Texture guideS2AppleFarRight
+    - // @input Asset.Texture guideS2VaseFarLeft
+    - // @input Asset.Texture guideS2VaseUpperLeft
+    - // @input Asset.Texture guideS2VaseUpperRight
+    - // @input Asset.Texture guideS2VaseFarRight
+    - // @input Asset.Texture guideS3MugFarLeft
+    - // @input Asset.Texture guideS3MugUpperLeft
+    - // @input Asset.Texture guideS3MugUpperRight
+    - // @input Asset.Texture guideS3MugFarRight
+    - // @input Asset.Texture guideS3AppleFarLeft
+    - // @input Asset.Texture guideS3AppleUpperLeft
+    - // @input Asset.Texture guideS3AppleUpperRight
+    - // @input Asset.Texture guideS3AppleFarRight
+    - // @input Asset.Texture guideS3VaseFarLeft
+    - // @input Asset.Texture guideS3VaseUpperLeft
+    - // @input Asset.Texture guideS3VaseUpperRight
+    - // @input Asset.Texture guideS3VaseFarRight
+    - // @input Asset.Texture standinS0Linen
+    - // @input Asset.Texture standinS1Mug
+    - // @input Asset.Texture standinS1Apple
+    - // @input Asset.Texture standinS1Vase
+    - // @input Asset.Texture standinS2MugFarLeft
+    - // @input Asset.Texture standinS2MugUpperLeft
+    - // @input Asset.Texture standinS2MugUpperRight
+    - // @input Asset.Texture standinS2MugFarRight
+    - // @input Asset.Texture standinS2AppleFarLeft
+    - // @input Asset.Texture standinS2AppleUpperLeft
+    - // @input Asset.Texture standinS2AppleUpperRight
+    - // @input Asset.Texture standinS2AppleFarRight
+    - // @input Asset.Texture standinS2VaseFarLeft
+    - // @input Asset.Texture standinS2VaseUpperLeft
+    - // @input Asset.Texture standinS2VaseUpperRight
+    - // @input Asset.Texture standinS2VaseFarRight
+    - // @input Asset.Texture standinS3MugFarLeft
+    - // @input Asset.Texture standinS3MugUpperLeft
+    - // @input Asset.Texture standinS3MugUpperRight
+    - // @input Asset.Texture standinS3MugFarRight
+    - // @input Asset.Texture standinS3AppleFarLeft
+    - // @input Asset.Texture standinS3AppleUpperLeft
+    - // @input Asset.Texture standinS3AppleUpperRight
+    - // @input Asset.Texture standinS3AppleFarRight
+    - // @input Asset.Texture standinS3VaseFarLeft
+    - // @input Asset.Texture standinS3VaseUpperLeft
+    - // @input Asset.Texture standinS3VaseUpperRight
+    - // @input Asset.Texture standinS3VaseFarRight
